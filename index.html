@@ -7,7 +7,7 @@
 <title>KwaXolo Traditional Council | Heritage & Future</title>
 <style>
 :root{--green:#173f32;--green2:#245844;--gold:#b58a3a;--cream:#f7f5ef;--paper:#fffefa;--ink:#24332c;--muted:#68766e;--line:#e6e2d8}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;overflow-x:hidden}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 Georgia,"Times New Roman",serif}
 a{color:inherit;text-decoration:none}.sans{font-family:Arial,Helvetica,sans-serif}.topbar{background:var(--green);color:#f7f3e9;font:12px Arial,sans-serif;letter-spacing:.08em;padding:9px max(5vw,20px);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 header{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.nav{max-width:1180px;margin:auto;padding:17px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:13px}.crest{width:48px;height:48px;border:1.5px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--green);font-size:22px}.brand strong{display:block;color:var(--green);font:700 15px Arial,sans-serif;letter-spacing:.09em}.brand small{display:block;color:var(--gold);font:11px Arial,sans-serif;letter-spacing:.16em;margin-top:4px}.links{display:flex;gap:23px;align-items:center;font:13px Arial,sans-serif;color:#42554b}.links a:hover{color:var(--gold)}.menu{display:none;border:1px solid var(--line);background:white;padding:9px 12px;border-radius:4px}
 .hero{min-height:570px;display:grid;grid-template-columns:1.02fr .98fr;background:var(--green);color:#fff}.hero-copy{padding:86px max(5vw,28px) 75px max(8vw,30px);align-self:center}.eyebrow{font:11px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#d9bd80}.hero h1{font-size:clamp(42px,5vw,68px);line-height:1.06;font-weight:400;margin:18px 0 20px;max-width:620px}.hero p{font:16px/1.8 Arial,sans-serif;color:#e0e9e2;max-width:530px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-block;padding:13px 20px;border-radius:3px;font:700 12px Arial,sans-serif;letter-spacing:.04em}.btn.gold{background:var(--gold);color:#fff}.btn.outline{border:1px solid #aebfb2;color:#fff}.hero-image{min-height:570px;background:linear-gradient(90deg,rgba(23,63,50,.22),rgba(23,63,50,.04)),url('https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1400&q=85') center/cover}
@@ -18,7 +18,7 @@ section{scroll-margin-top:90px}.wrap{max-width:1120px;margin:auto;padding:78px 2
 .band{background:#eee9dc}.opportunities{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.op{background:var(--paper);padding:25px;border-left:3px solid var(--gold)}.op h3{margin:0 0 7px;color:var(--green);font-size:21px;font-weight:400}.op p{font:14px/1.7 Arial,sans-serif;color:var(--muted);margin:0}
 .contact{background:var(--green);color:white}.contact h2{color:white}.contact p{font:14px/1.8 Arial,sans-serif;color:#dce6df}.contact .wrap{display:flex;justify-content:space-between;align-items:center;gap:35px}.contact .eyebrow{color:#d9bd80}
 footer{background:#102e25;color:#c7d2ca;padding:25px max(5vw,20px);font:12px Arial,sans-serif;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-@media(max-width:800px){.links{display:none}.menu{display:block}.hero{grid-template-columns:1fr}.hero-copy{padding:65px 25px}.hero-image{min-height:300px;grid-row:1}.cards{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr;gap:28px}.heritage-image{min-height:280px}.contact .wrap{display:block}}
+@media(max-width:800px){.links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--paper);border-bottom:1px solid var(--line);box-shadow:0 8px 16px rgba(0,0,0,.08)}.links.open{display:flex}.links a{padding:15px 24px;border-top:1px solid var(--line)}.menu{display:block}.hero{grid-template-columns:1fr}.hero-copy{padding:65px 25px}.hero-image{min-height:300px;grid-row:1}.cards{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr;gap:28px}.heritage-image{min-height:280px}.contact .wrap{display:block}}
 @media(max-width:520px){.topbar{justify-content:center}.nav{padding:13px 17px}.brand strong{font-size:12px}.brand small{font-size:9px}.crest{width:42px;height:42px}.hero h1{font-size:43px}.cards,.opportunities{grid-template-columns:1fr}.wrap{padding:58px 19px}.hero-image{min-height:245px}}
 </style>
 </head>
@@ -27,7 +27,7 @@ footer{background:#102e25;color:#c7d2ca;padding:25px max(5vw,20px);font:12px Ari
 <header><nav class="nav">
 <a class="brand" href="#home"><span class="crest">✧</span><span><strong>KWAXOLO</strong><small>TRADITIONAL COUNCIL</small></span></a>
 <div class="links"><a href="#about">ABOUT</a><a href="#heritage">HERITAGE</a><a href="#development">DEVELOPMENT</a><a href="#opportunities">OPPORTUNITIES</a><a href="#contact">CONTACT</a></div>
-<button class="menu" onclick="document.querySelector('.links').style.display=document.querySelector('.links').style.display==='flex'?'none':'flex'">MENU</button>
+<button class="menu" aria-expanded="false" onclick="var l=document.querySelector('.links');this.setAttribute('aria-expanded',l.classList.toggle('open'))">MENU</button>
 </nav></header>
 <div class="notice">A proposed digital platform for KwaXolo Traditional Council · Demonstration concept</div>
 <main id="home">
@@ -57,4 +57,5 @@ footer{background:#102e25;color:#c7d2ca;padding:25px max(5vw,20px);font:12px Ari
 <section id="contact" class="contact"><div class="wrap"><div><div class="eyebrow">Connect with KwaXolo</div><h2>Let’s build a stronger future together.</h2><p>For official enquiries, community information or partnership discussions, contact the Traditional Council through its designated office.</p></div><a class="btn gold" href="mailto:">CONTACT DETAILS TO BE ADDED</a></div></section>
 </main>
 <footer><span>© KwaXolo Traditional Council · Website demonstration</span><span>Official content, leadership details and contact information subject to Council approval.</span></footer>
+<script>document.querySelectorAll('.links a').forEach(function(a){a.addEventListener('click',function(){document.querySelector('.links').classList.remove('open')})})</script>
 </body></html>
