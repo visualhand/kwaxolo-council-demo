@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="KwaXolo Traditional Council — heritage, community development and opportunities.">
+<title>KwaXolo Traditional Council | Heritage & Future</title>
+<style>
+:root{--green:#173f32;--green2:#245844;--gold:#b58a3a;--cream:#f7f5ef;--paper:#fffefa;--ink:#24332c;--muted:#68766e;--line:#e6e2d8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 Georgia,"Times New Roman",serif}
+a{color:inherit;text-decoration:none}.sans{font-family:Arial,Helvetica,sans-serif}.topbar{background:var(--green);color:#f7f3e9;font:12px Arial,sans-serif;letter-spacing:.08em;padding:9px max(5vw,20px);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.nav{max-width:1180px;margin:auto;padding:17px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:13px}.crest{width:48px;height:48px;border:1.5px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--green);font-size:22px}.brand strong{display:block;color:var(--green);font:700 15px Arial,sans-serif;letter-spacing:.09em}.brand small{display:block;color:var(--gold);font:11px Arial,sans-serif;letter-spacing:.16em;margin-top:4px}.links{display:flex;gap:23px;align-items:center;font:13px Arial,sans-serif;color:#42554b}.links a:hover{color:var(--gold)}.menu{display:none;border:1px solid var(--line);background:white;padding:9px 12px;border-radius:4px}
+.hero{min-height:570px;display:grid;grid-template-columns:1.02fr .98fr;background:var(--green);color:#fff}.hero-copy{padding:86px max(5vw,28px) 75px max(8vw,30px);align-self:center}.eyebrow{font:11px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#d9bd80}.hero h1{font-size:clamp(42px,5vw,68px);line-height:1.06;font-weight:400;margin:18px 0 20px;max-width:620px}.hero p{font:16px/1.8 Arial,sans-serif;color:#e0e9e2;max-width:530px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-block;padding:13px 20px;border-radius:3px;font:700 12px Arial,sans-serif;letter-spacing:.04em}.btn.gold{background:var(--gold);color:#fff}.btn.outline{border:1px solid #aebfb2;color:#fff}.hero-image{min-height:570px;background:linear-gradient(90deg,rgba(23,63,50,.22),rgba(23,63,50,.04)),url('https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1400&q=85') center/cover}
+.notice{background:#eee9dc;border-bottom:1px solid #e0d8c7;text-align:center;padding:11px 20px;font:12px Arial,sans-serif;color:#5b6259}
+section{scroll-margin-top:90px}.wrap{max-width:1120px;margin:auto;padding:78px 24px}.section-head{text-align:center;max-width:700px;margin:0 auto 38px}.section-head .eyebrow{color:var(--gold)}h2{font-size:clamp(30px,3.5vw,42px);font-weight:400;line-height:1.15;color:var(--green);margin:12px 0}.section-head p,.intro p{font:15px/1.8 Arial,sans-serif;color:var(--muted)}.rule{width:54px;height:2px;background:var(--gold);margin:18px auto}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:var(--paper);border:1px solid var(--line);padding:27px 25px;min-height:220px}.card .num{font:11px Arial,sans-serif;letter-spacing:.15em;color:var(--gold)}.card h3{font-size:23px;font-weight:400;color:var(--green);margin:13px 0 9px}.card p{font:14px/1.7 Arial,sans-serif;color:var(--muted);margin:0 0 15px}.more{font:700 11px Arial,sans-serif;color:var(--green2);letter-spacing:.06em}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.heritage-image{min-height:390px;background:url('https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1100&q=85') center/cover;border:9px solid #eee9dc}.intro h2{font-size:42px}.intro .eyebrow{color:var(--gold)}
+.band{background:#eee9dc}.opportunities{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.op{background:var(--paper);padding:25px;border-left:3px solid var(--gold)}.op h3{margin:0 0 7px;color:var(--green);font-size:21px;font-weight:400}.op p{font:14px/1.7 Arial,sans-serif;color:var(--muted);margin:0}
+.contact{background:var(--green);color:white}.contact h2{color:white}.contact p{font:14px/1.8 Arial,sans-serif;color:#dce6df}.contact .wrap{display:flex;justify-content:space-between;align-items:center;gap:35px}.contact .eyebrow{color:#d9bd80}
+footer{background:#102e25;color:#c7d2ca;padding:25px max(5vw,20px);font:12px Arial,sans-serif;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:800px){.links{display:none}.menu{display:block}.hero{grid-template-columns:1fr}.hero-copy{padding:65px 25px}.hero-image{min-height:300px;grid-row:1}.cards{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr;gap:28px}.heritage-image{min-height:280px}.contact .wrap{display:block}}
+@media(max-width:520px){.topbar{justify-content:center}.nav{padding:13px 17px}.brand strong{font-size:12px}.brand small{font-size:9px}.crest{width:42px;height:42px}.hero h1{font-size:43px}.cards,.opportunities{grid-template-columns:1fr}.wrap{padding:58px 19px}.hero-image{min-height:245px}}
+</style>
+</head>
+<body>
+<div class="topbar"><span>KWAZULU-NATAL · SOUTH AFRICA</span><span>OFFICIAL COMMUNITY INFORMATION & DEVELOPMENT PLATFORM</span></div>
+<header><nav class="nav">
+<a class="brand" href="#home"><span class="crest">✧</span><span><strong>KWAXOLO</strong><small>TRADITIONAL COUNCIL</small></span></a>
+<div class="links"><a href="#about">ABOUT</a><a href="#heritage">HERITAGE</a><a href="#development">DEVELOPMENT</a><a href="#opportunities">OPPORTUNITIES</a><a href="#contact">CONTACT</a></div>
+<button class="menu" onclick="document.querySelector('.links').style.display=document.querySelector('.links').style.display==='flex'?'none':'flex'">MENU</button>
+</nav></header>
+<div class="notice">A proposed digital platform for KwaXolo Traditional Council · Demonstration concept</div>
+<main id="home">
+<section class="hero"><div class="hero-copy">
+<div class="eyebrow">Heritage · Leadership · Opportunity</div>
+<h1>Honouring our heritage. Shaping our future.</h1>
+<p>A central digital platform to share KwaXolo’s cultural heritage, community priorities and development opportunities with residents, visitors and partners.</p>
+<div class="actions"><a class="btn gold" href="#about">DISCOVER KWAXOLO</a><a class="btn outline" href="#opportunities">PARTNER WITH US</a></div>
+</div><div class="hero-image" role="img" aria-label="Illustrative landscape photograph"></div></section>
+<section id="about"><div class="wrap split"><div class="intro"><div class="eyebrow">Welcome to KwaXolo</div><h2>A community with heritage and ambition.</h2><div class="rule" style="margin-left:0"></div><p>This platform is envisioned as a reliable point of reference for information about the Traditional Council, its work and the aspirations of the community.</p><p>It can bring together official notices, cultural resources, development updates and ways for institutions and partners to engage with KwaXolo.</p><a class="more" href="#contact">ENQUIRE ABOUT THE COUNCIL →</a></div><div class="heritage-image" role="img" aria-label="Illustrative KwaZulu-Natal landscape"></div></div></section>
+<section id="heritage" class="band"><div class="wrap"><div class="section-head"><div class="eyebrow">Identity & belonging</div><h2>Culture, history & heritage</h2><div class="rule"></div><p>A dedicated space to document and celebrate KwaXolo’s history, traditions, places of significance and cultural knowledge for present and future generations.</p></div><div class="cards">
+<article class="card"><span class="num">01 / HISTORY</span><h3>Our history</h3><p>Share verified historical accounts, milestones and stories that help explain KwaXolo’s identity.</p></article>
+<article class="card"><span class="num">02 / TRADITIONS</span><h3>Living traditions</h3><p>Highlight cultural practices, language, ceremonies and knowledge with community guidance.</p></article>
+<article class="card"><span class="num">03 / PLACES</span><h3>Places of significance</h3><p>Introduce heritage sites and places that hold cultural, historical or community importance.</p></article>
+</div></div></section>
+<section id="development"><div class="wrap"><div class="section-head"><div class="eyebrow">Building together</div><h2>Community development</h2><div class="rule"></div><p>A transparent showcase for community priorities, initiatives and project progress.</p></div><div class="cards">
+<article class="card"><span class="num">01 / PEOPLE</span><h3>Youth & skills</h3><p>Feature skills development, education, youth initiatives and opportunities.</p></article>
+<article class="card"><span class="num">02 / LIVELIHOODS</span><h3>Local enterprise</h3><p>Promote local businesses, agriculture, cooperatives and entrepreneurship.</p></article>
+<article class="card"><span class="num">03 / PROJECTS</span><h3>Development projects</h3><p>Publish project summaries, partners, milestones and verified progress updates.</p></article>
+</div></div></section>
+<section id="opportunities" class="band"><div class="wrap"><div class="section-head"><div class="eyebrow">Working in partnership</div><h2>Opportunities & partnerships</h2><div class="rule"></div><p>A clear starting point for organisations interested in contributing to KwaXolo’s long-term development.</p></div><div class="opportunities">
+<div class="op"><h3>Government collaboration</h3><p>A channel for departments and public institutions to engage on community priorities and programmes.</p></div>
+<div class="op"><h3>Investment & enterprise</h3><p>Present verified opportunities for responsible investment, local business and job creation.</p></div>
+<div class="op"><h3>Tourism & heritage</h3><p>Connect visitors and tourism operators with local attractions, cultural experiences and services.</p></div>
+<div class="op"><h3>Development partners</h3><p>Help NGOs, funders and institutions identify areas for collaboration and community impact.</p></div>
+</div></div></section>
+<section id="contact" class="contact"><div class="wrap"><div><div class="eyebrow">Connect with KwaXolo</div><h2>Let’s build a stronger future together.</h2><p>For official enquiries, community information or partnership discussions, contact the Traditional Council through its designated office.</p></div><a class="btn gold" href="mailto:">CONTACT DETAILS TO BE ADDED</a></div></section>
+</main>
+<footer><span>© KwaXolo Traditional Council · Website demonstration</span><span>Official content, leadership details and contact information subject to Council approval.</span></footer>
+</body></html>
